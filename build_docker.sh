@@ -19,12 +19,6 @@ DOCKER_GID=${4:-$DOCKER_GID}
 DOCKER_UID=${5:-$DOCKER_UID}
 IMAGE_NAME="steam_${UBUNTU_VERSION}_${ROS_DISTRO}"
 
-# Set PYTHON_VERSION based on ROS_DISTRO
-if [ "$ROS_DISTRO" = "noetic" ]; then
-    PYTHON_VERSION="python3"
-else
-    PYTHON_VERSION="python"
-fi
 
 # Print build info
 echo "======================="
